@@ -1,0 +1,37 @@
+R_DEF: Internal format may change without notice
+local
+id btnLoadWeb
+id btnOtaAll
+id btnQuickPc
+id btnQuickPhone
+id btnScanBle
+id btnSendBleConfig
+id btnSendWifiConfig
+id btnTabBle
+id btnTabServer
+id btnTabWeb
+id btnToggleServer
+id btnUsePhoneIp
+id containerBleDevices
+id containerNodeCards
+id etDeviceName
+id etServerIp
+id etWebUrl
+id etWifiPass
+id etWifiSsid
+id layoutBleTab
+id layoutServerTab
+id layoutWebTab
+id pbMotion
+id tvBleLog
+id tvBleTarget
+id tvEchoPings
+id tvMotionValue
+id tvNodeDetails
+id tvNodeHeader
+id tvRoomPresence
+id tvServerDesc
+id tvTopIp
+id webViewDashboard
+layout activity_main
+string app_name

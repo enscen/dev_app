@@ -1,0 +1,16 @@
+[Unit]
+Description=HomeSense server (presence + face fusion)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/home-sense/server
+ExecStart=/home/pi/home-sense/server/.venv/bin/uvicorn homesense.main:app --host 0.0.0.0 --port 8000
+Restart=always
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

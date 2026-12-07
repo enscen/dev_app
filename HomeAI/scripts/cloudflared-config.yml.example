@@ -1,0 +1,7 @@
+tunnel: homesense
+credentials-file: /home/pi/.cloudflared/REPLACE-WITH-UUID.json
+
+ingress:
+  - hostname: homesense.tenmien.com
+    service: http://localhost:8000
+  - service: http_status:404

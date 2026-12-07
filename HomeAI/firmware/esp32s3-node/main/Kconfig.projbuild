@@ -1,0 +1,56 @@
+menu "HomeSense config"
+
+config HOMESENSE_WIFI_SSID
+    string "WiFi SSID (2.4GHz)"
+    default "MyWiFi"
+
+config HOMESENSE_WIFI_PASSWORD
+    string "WiFi password"
+    default ""
+
+config HOMESENSE_SERVER_IP
+    string "Server IP (Raspberry Pi)"
+    default "192.168.1.100"
+
+config HOMESENSE_STATE_PORT
+    int "UDP state report port"
+    default 5007
+
+config HOMESENSE_PING_PORT
+    int "UDP ping/echo port for CSI traffic"
+    default 5008
+
+config HOMESENSE_ESP_PORT
+    int "UDP port to receive identity from server"
+    default 8765
+
+config HOMESENSE_DEVICE_NAME
+    string "Device name (BLE advertising + report)"
+    default "HomeSense-01"
+
+config HOMESENSE_UART_RX
+    int "LD2410B UART RX GPIO"
+    default 16
+
+config HOMESENSE_UART_TX
+    int "LD2410B UART TX GPIO"
+    default 17
+
+config HOMESENSE_CSI_MOTION_MIN
+    int "CSI motion minimum score (adaptive threshold floor)"
+    range 1 100
+    default 6
+
+config HOMESENSE_CSI_HOLD_S
+    int "CSI presence hold seconds after last motion"
+    default 45
+
+config HOMESENSE_RADAR_TIMEOUT_MS
+    int "Radar frame timeout ms (no frame => radar offline)"
+    default 2500
+
+config HOMESENSE_EXIT_DWELL_S
+    int "Exit dwell seconds (leave after quiet this long)"
+    default 30
+
+endmenu

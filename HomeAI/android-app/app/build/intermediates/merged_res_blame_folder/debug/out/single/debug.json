@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.homesense.app-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "com.homesense.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.homesense.app-merged_res-4:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.homesense.app-main-6:\\layout\\activity_main.xml"
+    }
+]

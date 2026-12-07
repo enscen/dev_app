@@ -1,0 +1,121 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:2:1-37:12
+INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:2:1-37:12
+INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:2:1-37:12
+INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:2:1-37:12
+INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:2:1-37:12
+INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:2:1-37:12
+INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:2:1-37:12
+	package
+		INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:2:1-37:12
+		INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:2:1-37:12
+		INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:2:1-37:12
+		INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:4:5-67
+	android:name
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:4:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:5:5-79
+	android:name
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:5:22-76
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:6:5-76
+	android:name
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:6:22-73
+uses-permission#android.permission.CHANGE_WIFI_MULTICAST_STATE
+ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:7:5-86
+	android:name
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:7:22-83
+uses-permission#android.permission.WAKE_LOCK
+ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:8:5-68
+	android:name
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:8:22-65
+uses-permission#android.permission.BLUETOOTH
+ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:11:5-95
+	android:maxSdkVersion
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:11:66-92
+	android:name
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:11:22-65
+uses-permission#android.permission.BLUETOOTH_ADMIN
+ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:12:5-101
+	android:maxSdkVersion
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:12:72-98
+	android:name
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:12:22-71
+uses-permission#android.permission.BLUETOOTH_SCAN
+ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:13:5-120
+	android:usesPermissionFlags
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:13:71-117
+	android:name
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:13:22-70
+uses-permission#android.permission.BLUETOOTH_CONNECT
+ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:14:5-76
+	android:name
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:14:22-73
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:15:5-79
+	android:name
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:15:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:16:5-81
+	android:name
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:16:22-78
+application
+ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:18:5-35:19
+	android:supportsRtl
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:22:9-35
+	android:label
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:21:9-34
+	android:icon
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:20:9-56
+	android:allowBackup
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:19:9-35
+	android:theme
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:24:9-59
+	android:usesCleartextTraffic
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:23:9-44
+activity#com.homesense.app.MainActivity
+ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:25:9-34:20
+	android:windowSoftInputMode
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:29:13-55
+	android:exported
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:28:13-36
+	android:configChanges
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:27:13-59
+	android:name
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:26:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:30:13-33:29
+action#android.intent.action.MAIN
+ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:31:17-69
+	android:name
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:31:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:32:17-77
+	android:name
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:32:27-74
+uses-sdk
+INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml
+INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml
+INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml
+INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml
+		INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml
+		ADDED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml
+		INJECTED from D:\HomeAI\android-app\app\src\main\AndroidManifest.xml

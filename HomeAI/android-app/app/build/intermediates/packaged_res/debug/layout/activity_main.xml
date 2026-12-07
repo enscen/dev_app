@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0b1120"
+    android:orientation="vertical">
+
+    <!-- Top App Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1e293b"
+        android:padding="12dp"
+        android:gravity="center_vertical">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="📡 HomeSense Mobile"
+            android:textColor="#38bdf8"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/tvTopIp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="IP: --"
+            android:textColor="#94a3b8"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- Navigation Tabs -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1e293b"
+        android:orientation="horizontal"
+        android:paddingBottom="6dp">
+        <Button
+            android:id="@+id/btnTabServer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Server Mode"
+            android:textColor="#ffffff"
+            android:textSize="12sp" />
+        <Button
+            android:id="@+id/btnTabBle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="BLE Config"
+            android:textColor="#94a3b8"
+            android:textSize="12sp" />
+        <Button
+            android:id="@+id/btnTabWeb"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Dashboard"
+            android:textColor="#94a3b8"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- CONTENT CONTAINERS -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- TAB 1: SERVER MODE -->
+        <ScrollView
+            android:id="@+id/layoutServerTab"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Server Toggle Card -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#1e293b"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Máy Chủ HomeSense Di Động"
+                        android:textColor="#ffffff"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:id="@+id/tvServerDesc"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="Nhận dữ liệu CSI từ ESP32 qua UDP 5007 và phản hồi Ping 5008 mà không cần máy tính."
+                        android:textColor="#94a3b8"
+                        android:textSize="13sp" />
+                    <Button
+                        android:id="@+id/btnToggleServer"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="BẬT SERVER TRÊN ĐIỆN THOẠI"
+                        android:textColor="#ffffff"
+                        android:backgroundTint="#0284c7" />
+                </LinearLayout>
+
+                <!-- Room State Card -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:background="#1e293b"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="TRẠNG THÁI PHÒNG (GIỜ THỰC)"
+                        android:textColor="#94a3b8"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:id="@+id/tvRoomPresence"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:gravity="center"
+                        android:padding="14dp"
+                        android:text="PHÒNG TRỐNG (0%)"
+                        android:textColor="#94a3b8"
+                        android:background="#0f172a"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+                    
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Mức chuyển động CSI:"
+                            android:textColor="#94a3b8"
+                            android:textSize="13sp" />
+                        <TextView
+                            android:id="@+id/tvMotionValue"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="0.0"
+                            android:textColor="#38bdf8"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                    <ProgressBar
+                        android:id="@+id/pbMotion"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="8dp"
+                        android:layout_marginTop="6dp"
+                        android:max="500"
+                        android:progress="0"
+                        android:progressTint="#38bdf8" />
+
+                    <TextView
+                        android:id="@+id/tvEchoPings"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="Gói CSI Ping phản hồi: 0"
+                        android:textColor="#64748b"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <!-- Connected Nodes Card -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:background="#1e293b"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:id="@+id/tvNodeHeader"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="DANH SÁCH ESP32 (0 online)"
+                            android:textColor="#94a3b8"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+                        <Button
+                            android:id="@+id/btnOtaAll"
+                            android:layout_width="wrap_content"
+                            android:layout_height="36dp"
+                            android:text="⚡ OTA TẤT CẢ"
+                            android:textColor="#ffffff"
+                            android:textSize="11sp"
+                            android:backgroundTint="#2563eb" />
+                    </LinearLayout>
+                    <TextView
+                        android:id="@+id/tvNodeDetails"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Chưa có node ESP32 nào kết nối."
+                        android:textColor="#cbd5e1"
+                        android:textSize="13sp" />
+                    <LinearLayout
+                        android:id="@+id/containerNodeCards"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="vertical" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- TAB 2: BLE CONFIG -->
+        <ScrollView
+            android:id="@+id/layoutBleTab"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone"
+            android:padding="16dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <Button
+                    android:id="@+id/btnScanBle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🔍 QUÉT THIẾT BỊ HOMESENSE BLE"
+                    android:textColor="#ffffff"
+                    android:backgroundTint="#0284c7" />
+
+                <!-- Discovered Devices Container -->
+                <LinearLayout
+                    android:id="@+id/containerBleDevices"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="vertical" />
+
+                <!-- Config Inputs Card -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:background="#1e293b"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+                    <TextView
+                        android:id="@+id/tvBleTarget"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Thiết bị: Chưa chọn (Hãy bấm Quét và Kết nối)"
+                        android:textColor="#38bdf8"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="Tên thiết bị (Device Name):"
+                        android:textColor="#94a3b8"
+                        android:textSize="12sp" />
+                    <EditText
+                        android:id="@+id/etDeviceName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="HomeSense-01"
+                        android:textColor="#ffffff"
+                        android:backgroundTint="#38bdf8" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Tên WiFi (SSID):"
+                        android:textColor="#94a3b8"
+                        android:textSize="12sp" />
+                    <EditText
+                        android:id="@+id/etWifiSsid"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Enscen"
+                        android:textColor="#ffffff"
+                        android:backgroundTint="#38bdf8" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Mật khẩu WiFi:"
+                        android:textColor="#94a3b8"
+                        android:textSize="12sp" />
+                    <EditText
+                        android:id="@+id/etWifiPass"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="textPassword"
+                        android:text="Kcenscen"
+                        android:textColor="#ffffff"
+                        android:backgroundTint="#38bdf8" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:gravity="center_vertical">
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Server IP:"
+                            android:textColor="#94a3b8"
+                            android:textSize="12sp" />
+                        <Button
+                            android:id="@+id/btnUsePhoneIp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="36dp"
+                            android:text="Dùng IP Phone"
+                            android:textSize="11sp"
+                            android:backgroundTint="#334155" />
+                    </LinearLayout>
+                    <EditText
+                        android:id="@+id/etServerIp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="192.168.1.3"
+                        android:textColor="#ffffff"
+                        android:backgroundTint="#38bdf8" />
+
+                    <Button
+                        android:id="@+id/btnSendBleConfig"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:text="GỬI CẤU HÌNH QUA BLUETOOTH"
+                        android:textColor="#ffffff"
+                        android:backgroundTint="#10b981" />
+
+                    <Button
+                        android:id="@+id/btnSendWifiConfig"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="📶 ĐỔI CẤU HÌNH QUA WIFI (UDP)"
+                        android:textColor="#ffffff"
+                        android:backgroundTint="#0284c7" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvBleLog"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="#0f172a"
+                    android:padding="12dp"
+                    android:text="Nhật ký BLE sẽ hiển thị ở đây."
+                    android:textColor="#94a3b8"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- TAB 3: WEB DASHBOARD -->
+        <LinearLayout
+            android:id="@+id/layoutWebTab"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:visibility="gone">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="8dp"
+                android:background="#1e293b"
+                android:gravity="center_vertical">
+                <EditText
+                    android:id="@+id/etWebUrl"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="http://192.168.1.3:8000/?token=homesense123"
+                    android:textColor="#ffffff"
+                    android:textSize="12sp" />
+                <Button
+                    android:id="@+id/btnLoadWeb"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Tải lại"
+                    android:textSize="12sp" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="6dp"
+                android:background="#0f172a"
+                android:orientation="horizontal">
+                <Button
+                    android:id="@+id/btnQuickPc"
+                    android:layout_width="0dp"
+                    android:layout_height="36dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="4dp"
+                    android:text="🖥️ PC Server"
+                    android:textSize="11sp"
+                    android:backgroundTint="#334155" />
+                <Button
+                    android:id="@+id/btnQuickPhone"
+                    android:layout_width="0dp"
+                    android:layout_height="36dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="4dp"
+                    android:text="📱 Phone Server"
+                    android:textSize="11sp"
+                    android:backgroundTint="#334155" />
+            </LinearLayout>
+            <WebView
+                android:id="@+id/webViewDashboard"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+        </LinearLayout>
+
+    </FrameLayout>
+
+</LinearLayout>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeSense - Giám sát phòng</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="logo">●</span> HomeSense
+    <span id="device" class="device"></span>
+  </div>
+  <div class="conn">
+    <span id="server-badge" class="badge server-badge" title="IP Máy chủ PC">🖥️ Server: <b id="server-ip-val">192.168.1.3</b></span>
+    <span id="esp-badge" class="badge esp-badge">0 ESP kết nối</span>
+    <span id="dot" class="dot"></span>
+    <span id="conn-text">Đang kết nối...</span>
+  </div>
+</header>
+
+<main>
+  <section id="hero" class="card hero">
+    <div id="status" class="status">Đang tải...</div>
+    <div id="person" class="person"></div>
+    <div id="conf-wrap" class="bar-wrap"><div id="conf-bar" class="bar"></div></div>
+    <div id="meta" class="meta"></div>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <h2>Radar 24GHz (LD2410B)</h2>
+      <div class="big" id="radar-state">-</div>
+      <table>
+        <tr><td>Di chuyển</td><td id="radar-mov">-</td></tr>
+        <tr><td>Đứng yên</td><td id="radar-stat">-</td></tr>
+        <tr><td>Khoảng phát hiện</td><td id="radar-det">-</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h2>WiFi CSI (ESP32-S3)</h2>
+      <div class="big" id="csi-presence">-</div>
+      <div class="bar-wrap"><div id="csi-bar" class="bar"></div></div>
+      <table>
+        <tr><td>Chuyển động</td><td id="csi-motion">-</td></tr>
+        <tr><td>RSSI</td><td id="csi-rssi">-</td></tr>
+        <tr><td>Mẫu/giây</td><td id="csi-pps">-</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <div class="card-header-flex">
+        <h2>Thiết bị kết nối</h2>
+        <span id="dev-count" class="badge">0 online</span>
+      </div>
+      <div id="nodes-list" class="nodes-list"></div>
+      <table>
+        <tr><td>Khuôn mặt gần nhất</td><td id="dev-face">-</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section class="grid grid-config">
+    <div class="card">
+      <h2>Đổi WiFi thiết bị</h2>
+      <form id="wifi-form" class="wifi-form" onsubmit="return false;">
+        <div class="field">
+          <label for="wifi-ssid">Tên WiFi mới (SSID):</label>
+          <input type="text" id="wifi-ssid" placeholder="Tên WiFi 2.4GHz" required>
+        </div>
+        <div class="field">
+          <label for="wifi-pass">Mật khẩu:</label>
+          <div class="pass-wrapper">
+            <input type="password" id="wifi-pass" placeholder="Mật khẩu WiFi">
+            <button type="button" id="toggle-pass" class="toggle-pass" title="Hiện/Ẩn mật khẩu" aria-label="Hiện/Ẩn mật khẩu">
+              <svg id="eye-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="wifi-server-ip">IP Máy chủ (Server IP nhận dữ liệu):</label>
+          <input type="text" id="wifi-server-ip" placeholder="Ví dụ: 192.168.43.153">
+        </div>
+        <div class="btn-group">
+          <button type="button" id="usb-btn" class="btn btn-usb" title="Cấu hình trực tiếp board đang cắm dây cáp USB vào máy">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+              <path d="M15 7v4h1v2h-3V5h2l-3-4-3 4h2v8H8v-2.07c.6-.35 1-.99 1-1.73 0-1.1-.9-2-2-2s-2 .9-2 2c0 .74.4 1.38 1 1.73V13c0 1.1.9 2 2 2h4v4.14c-.6.3-1 .92-1 1.63 0 1.1.9 2 2 2s2-.9 2-2c0-.71-.4-1.33-1-1.63V15h4c1.1 0 2-.9 2-2v-2h1V7h-3z"/>
+            </svg>
+            Cấu hình qua Cáp USB (Khuyên dùng)
+          </button>
+          <button type="button" id="wifi-btn" class="btn btn-sec">Đổi qua WiFi (UDP)</button>
+          <button type="button" id="ble-btn" class="btn btn-ble" title="Cấu hình không dây qua Bluetooth">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+              <path d="M14.5 12l4-4-5-5v6.5L9.5 6 8 7.5 12 12l-4 4.5 1.5 1.5 4-3.5V21l5-5-4-4zm-1-6.88L15.38 7 13.5 8.88V5.12zm0 13.76V15.12L15.38 17 13.5 18.88z"/>
+            </svg>
+            Cấu hình qua Bluetooth
+          </button>
+        </div>
+        <div id="wifi-status" class="wifi-status"></div>
+      </form>
+    </div>
+
+    <div class="card card-flasher">
+      <h2>⚡ Nạp Firmware ESP Mới (USB)</h2>
+      <div class="wifi-form">
+        <p class="subtext">Nạp toàn bộ Bootloader, Partition Table và Firmware HomeSense (CSI 5Hz) cho board ESP32 mới cắm cáp USB.</p>
+        
+        <div class="field">
+          <label for="flash-port">Cổng COM nhận diện:</label>
+          <div class="input-with-btn">
+            <select id="flash-port">
+              <option value="auto">⚡ Tự động nhận diện ESP32</option>
+            </select>
+            <button type="button" id="refresh-ports-btn" class="btn btn-sm" title="Quét lại cổng COM">🔄 Quét</button>
+          </div>
+        </div>
+
+        <div class="field-checkboxes">
+          <label class="checkbox-label">
+            <input type="checkbox" id="flash-erase"> Xóa sạch bộ nhớ (Full Erase)
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="flash-autoconfig" checked> Tự nạp WiFi &amp; Server IP sau khi nạp firmware
+          </label>
+        </div>
+
+        <button type="button" id="flash-btn" class="btn btn-flash">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+            <path d="M7 2v11h3v9l7-12h-4l4-8z"/>
+          </svg>
+          Nạp Firmware ESP Mới (Cáp USB)
+        </button>
+
+        <div style="margin-top: 14px; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 12px;">
+          <button type="button" id="ota-btn" class="btn btn-sm" style="width: 100%; background: #2563eb; display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 600; padding: 10px 16px;">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+              <path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"/>
+            </svg>
+            ⚡ Cập nhật qua WiFi (OTA tất cả board Online)
+          </button>
+        </div>
+
+        <div id="flash-status" class="flash-status"></div>
+        <pre id="flash-log" class="flash-log" style="display:none;"></pre>
+      </div>
+    </div>
+  </section>
+  </section>
+
+  <section class="card">
+    <h2>Lịch sử</h2>
+    <ul id="events" class="events"></ul>
+  </section>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>

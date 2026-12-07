@@ -1,0 +1,7 @@
+com.homesense.app-pngs-0 D:\HomeAI\android-app\app\build\generated\res\pngs\debug
+com.homesense.app-resValues-1 D:\HomeAI\android-app\app\build\generated\res\resValues\debug
+com.homesense.app-packageDebugResources-2 D:\HomeAI\android-app\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.homesense.app-packageDebugResources-3 D:\HomeAI\android-app\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.homesense.app-merged_res-4 D:\HomeAI\android-app\app\build\intermediates\merged_res\debug
+com.homesense.app-debug-5 D:\HomeAI\android-app\app\src\debug\res
+com.homesense.app-main-6 D:\HomeAI\android-app\app\src\main\res

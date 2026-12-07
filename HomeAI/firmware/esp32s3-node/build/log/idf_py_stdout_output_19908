@@ -1,0 +1,20 @@
+Command: ninja size
+[0/1] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\HomeAI\firmware\esp32s3-node\build && D:\esp\idf-tools\tools\cmake\3.30.2\bin\cmake.exe -D IDF_SIZE_TOOL=D:/esp/idf-tools/python_env/idf5.5_py3.11_env/Scripts/python.exe;-m;esp_idf_size -D MAP_FILE=D:/HomeAI/firmware/esp32s3-node/build/homesense-node.map -D OUTPUT_JSON= -P D:/esp/esp-idf/tools/cmake/run_size_tool.cmake"
+                            Memory Type Usage Summary                             
++--------------------------------------------------------------------------------+
+| Memory Type/Section | Used [bytes] | Used [%] | Remain [bytes] | Total [bytes] |
+|---------------------+--------------+----------+----------------+---------------|
+| Flash Code          |       965200 |          |                |               |
+|    .text            |       965200 |          |                |               |
+| Flash Data          |       202512 |          |                |               |
+|    .rodata          |       202016 |          |                |               |
+|    .appdesc         |          256 |          |                |               |
+|    .init_array      |          240 |          |                |               |
+| DRAM                |       147376 |    45.87 |         173920 |        321296 |
+|    .text            |       103700 |    32.28 |                |               |
+|    .bss             |        30168 |     9.39 |                |               |
+|    .data            |        13508 |      4.2 |                |               |
+| RTC SLOW            |           56 |     0.68 |           8136 |          8192 |
+|    .force_slow      |           32 |     0.39 |                |               |
+|    .rtc_reserved    |           24 |     0.29 |                |               |
++--------------------------------------------------------------------------------+

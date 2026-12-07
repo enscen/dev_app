@@ -1,0 +1,97 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.homesense.app"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+8-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="34" />
+9-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:4:5-67
+11-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:5:5-79
+12-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:5:22-76
+13    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+13-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:6:5-76
+13-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:6:22-73
+14    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+14-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:7:5-86
+14-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:7:22-83
+15    <uses-permission android:name="android.permission.WAKE_LOCK" />
+15-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:8:5-68
+15-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:8:22-65
+16
+17    <!-- Bluetooth permissions -->
+18    <uses-permission
+18-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:11:5-95
+19        android:name="android.permission.BLUETOOTH"
+19-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:11:22-65
+20        android:maxSdkVersion="30" />
+20-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:11:66-92
+21    <uses-permission
+21-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:12:5-101
+22        android:name="android.permission.BLUETOOTH_ADMIN"
+22-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:12:22-71
+23        android:maxSdkVersion="30" />
+23-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:12:72-98
+24    <uses-permission
+24-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:13:5-120
+25        android:name="android.permission.BLUETOOTH_SCAN"
+25-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:13:22-70
+26        android:usesPermissionFlags="neverForLocation" />
+26-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:13:71-117
+27    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+27-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:14:5-76
+27-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:14:22-73
+28    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+28-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:15:5-79
+28-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:15:22-76
+29    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+29-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:16:5-81
+29-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:16:22-78
+30
+31    <application
+31-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:18:5-35:19
+32        android:allowBackup="true"
+32-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:19:9-35
+33        android:debuggable="true"
+34        android:extractNativeLibs="false"
+35        android:icon="@android:drawable/ic_dialog_info"
+35-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:20:9-56
+36        android:label="HomeSense"
+36-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:21:9-34
+37        android:supportsRtl="true"
+37-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:22:9-35
+38        android:theme="@android:style/Theme.DeviceDefault"
+38-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:24:9-59
+39        android:usesCleartextTraffic="true" >
+39-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:23:9-44
+40        <activity
+40-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:25:9-34:20
+41            android:name="com.homesense.app.MainActivity"
+41-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:26:13-41
+42            android:configChanges="orientation|screenSize"
+42-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:27:13-59
+43            android:exported="true"
+43-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:28:13-36
+44            android:windowSoftInputMode="adjustResize" >
+44-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:29:13-55
+45            <intent-filter>
+45-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:30:13-33:29
+46                <action android:name="android.intent.action.MAIN" />
+46-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:31:17-69
+46-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:31:25-66
+47
+48                <category android:name="android.intent.category.LAUNCHER" />
+48-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:32:17-77
+48-->D:\HomeAI\android-app\app\src\main\AndroidManifest.xml:32:27-74
+49            </intent-filter>
+50        </activity>
+51    </application>
+52
+53</manifest>

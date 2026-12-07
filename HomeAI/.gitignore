@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Server
+server/homesense.db*
+server/models/
+
+# Facial
+facial/models/
+facial/cache/
+facial/gallery/*/
+!facial/gallery/.gitkeep
+
+# Firmware
+firmware/**/build/
+firmware/**/sdkconfig
+firmware/**/sdkconfig.old
+firmware/**/managed_components/
+
+# Flutter
+app/.dart_tool/
+app/.packages
+app/build/
+app/.flutter-plugins*
+app/android/
+app/ios/
+app/web/
+app/windows/
+app/linux/
+app/macos/
+
+# IDE
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,14 @@
+[Unit]
+Description=HomeSense facial recognition worker
+After=network-online.target
+
+[Service]
+Type=simple
+User=%i
+WorkingDirectory=%h/home-sense/facial
+ExecStart=%h/home-sense/facial/.venv/bin/python worker.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target
