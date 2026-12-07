@@ -1,0 +1,11 @@
+-encoding
+UTF-8
+-classpath
+"D:/Key truyenchuhay/remote/AndroidRemoteMirror/libs/zxing-core-3.5.3.jar"
+-d
+"D:/Key truyenchuhay/remote/AndroidRemoteMirror/build/classes"
+"D:/Key truyenchuhay/remote/AndroidRemoteMirror/src/com/utcbase64/remotemirror/AndroidRemoteMirrorApp.java"
+"D:/Key truyenchuhay/remote/AndroidRemoteMirror/src/com/utcbase64/remotemirror/PcInputController.java"
+"D:/Key truyenchuhay/remote/AndroidRemoteMirror/src/com/utcbase64/remotemirror/PcScreenBroadcaster.java"
+"D:/Key truyenchuhay/remote/AndroidRemoteMirror/src/com/utcbase64/remotemirror/QrCodePanel.java"
+"D:/Key truyenchuhay/remote/AndroidRemoteMirror/src/com/utcbase64/remotemirror/WebSocketRelayServer.java"

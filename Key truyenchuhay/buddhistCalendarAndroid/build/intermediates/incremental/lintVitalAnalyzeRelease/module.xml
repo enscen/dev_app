@@ -1,0 +1,19 @@
+<lint-module
+    format="1"
+    dir="D:\Key truyenchuhay\buddhistCalendarAndroid"
+    name=":buddhistCalendarAndroid"
+    type="APP"
+    maven="UTCBase64App:buddhistCalendarAndroid:"
+    agpVersion="8.1.0"
+    buildFolder="build"
+    bootClassPath="D:\codex-android-toolchain\android-sdk\platforms\android-34\android.jar;D:\codex-android-toolchain\android-sdk\build-tools\33.0.1\core-lambda-stubs.jar"
+    javaSourceLevel="1.8"
+    compileTarget="android-34"
+    neverShrinking="true">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>

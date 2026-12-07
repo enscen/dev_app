@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+Main-Class: com.utcbase64.remotemirror.AndroidRemoteMirrorApp
+Class-Path: libs/zxing-core-3.5.3.jar
+

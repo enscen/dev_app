@@ -1,0 +1,78 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.utcbase64.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+11-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:4:5-77
+11-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:4:22-74
+12    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+12-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:5:5-87
+12-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:5:22-84
+13    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+13-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:6:5-77
+13-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:6:22-74
+14
+15    <permission
+15-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+16        android:name="com.utcbase64.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+16-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+17        android:protectionLevel="signature" />
+17-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+18
+19    <uses-permission android:name="com.utcbase64.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+19-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+19-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+20
+21    <application
+21-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:8:5-30:19
+22        android:allowBackup="true"
+22-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:9:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+24        android:debuggable="true"
+25        android:extractNativeLibs="false"
+26        android:icon="@android:drawable/ic_menu_recent_history"
+26-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:10:9-64
+27        android:label="Androi UTC Time Basecode64 (AUTB)"
+27-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:11:9-58
+28        android:supportsRtl="true"
+28-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:12:9-35
+29        android:theme="@android:style/Theme.Material.Light" >
+29-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:13:9-60
+30        <activity
+30-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:15:9-22:20
+31            android:name="com.utcbase64.app.MainActivity"
+31-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:16:13-41
+32            android:exported="true" >
+32-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:17:13-36
+33            <intent-filter>
+33-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:18:13-21:29
+34                <action android:name="android.intent.action.MAIN" />
+34-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:19:17-69
+34-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:19:25-66
+35
+36                <category android:name="android.intent.category.LAUNCHER" />
+36-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:20:17-77
+36-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:20:27-74
+37            </intent-filter>
+38        </activity>
+39
+40        <service
+40-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:24:9-28:56
+41            android:name="com.utcbase64.app.TimeService"
+41-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:25:13-40
+42            android:enabled="true"
+42-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:26:13-35
+43            android:exported="false"
+43-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:27:13-37
+44            android:foregroundServiceType="dataSync" />
+44-->D:\Key truyenchuhay\app\src\main\AndroidManifest.xml:28:13-53
+45    </application>
+46
+47</manifest>

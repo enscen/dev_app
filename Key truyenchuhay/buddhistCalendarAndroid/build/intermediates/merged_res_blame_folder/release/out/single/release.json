@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-merged_res-8:\\layout_notification_calendar.xml.flat",
+        "source": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-main-9:\\layout\\notification_calendar.xml"
+    },
+    {
+        "merged": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-merged_res-8:\\drawable_widget_background.xml.flat",
+        "source": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-main-9:\\drawable\\widget_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-merged_res-8:\\xml_buddhist_calendar_widget_info.xml.flat",
+        "source": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-main-9:\\xml\\buddhist_calendar_widget_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-merged_res-8:\\drawable_widget_today_background.xml.flat",
+        "source": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-main-9:\\drawable\\widget_today_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-merged_res-8:\\drawable-nodpi_ic_launcher_ebc.png.flat",
+        "source": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-main-9:\\drawable-nodpi\\ic_launcher_ebc.png"
+    },
+    {
+        "merged": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-merged_res-8:\\layout_widget_buddhist_calendar.xml.flat",
+        "source": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-main-9:\\layout\\widget_buddhist_calendar.xml"
+    },
+    {
+        "merged": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-merged_res-8:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-main-9:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-merged_res-8:/xml_buddhist_calendar_tall_widget_info.xml.flat",
+        "source": "com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-main-9:/xml/buddhist_calendar_tall_widget_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-merged_res-8:\\drawable_ic_stat_ebc.xml.flat",
+        "source": "C:\\Users\\TOT DIGI\\.gradle\\daemon\\8.0\\com.utcbase64.buddhistcalendar.buddhistCalendarAndroid-main-9:\\drawable\\ic_stat_ebc.xml"
+    }
+]

@@ -1,0 +1,38 @@
+Enscen Buddhist Calendar
+
+Copyright (c) 2026 Enscen Group. All rights reserved, except for third-party
+components and data sources listed below.
+
+Third-party components and sources:
+
+1. AndroidX Core, Kotlin, Android Gradle Plugin and Android platform tooling
+   are used under their respective open-source licenses, including Apache
+   License 2.0 where applicable.
+
+2. Weather data is retrieved from Open-Meteo.
+   Source: https://open-meteo.com/
+   Open-Meteo API data is licensed under CC BY 4.0 and requires attribution.
+   The free API is for non-commercial use. A commercial app should use an
+   appropriate Open-Meteo commercial plan/API key or remove online weather.
+
+3. Quotes are loaded from a publisher-configured Google Sheet or local CSV.
+   Quote copyright/source: Enscen Excel quote file.
+   The quote file content is compiled from Dharma talks of Thầy Kim Cương
+   (Tuệ Nhãn Như Lai Minh Vương Phật) and Ngài Ngọc Đỉnh Lôi Ân Bồ Tát.
+   Vietnamese notice: Bản quyền nguồn Quote là file Excel của Enscen; nguồn
+   nội dung file Excel là tổng hợp bài pháp của Thầy Kim Cương (Tuệ Nhãn
+   Như Lai Minh Vương Phật) và Ngài Ngọc Đỉnh Lôi Ân Bồ Tát.
+
+4. Buddhist calendar events are bundled from publisher-provided lists. The app
+   publisher must verify permission or use public-domain/original summaries
+   before commercial distribution.
+
+5. The lunar calendar conversion is an algorithmic date calculation. Calendar
+   and religious event information should be checked before use in legal,
+   medical, financial or other high-stakes decisions.
+
+Privacy note:
+
+The app uses internet access to load quotes and weather. The app can read a
+background image selected by the user through Android's document picker. It
+does not require account login or OAuth.

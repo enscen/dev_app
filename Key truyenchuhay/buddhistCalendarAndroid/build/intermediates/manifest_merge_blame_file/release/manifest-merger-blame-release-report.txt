@@ -1,0 +1,132 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.utcbase64.buddhistcalendar"
+4    android:versionCode="7"
+5    android:versionName="1.6" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:4:5-67
+11-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+12-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:5:5-77
+12-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:5:22-74
+13    <uses-permission android:name="android.permission.READ_CALENDAR" />
+13-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:6:5-72
+13-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:6:22-69
+14    <uses-permission android:name="android.permission.WRITE_CALENDAR" />
+14-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:7:5-73
+14-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:7:22-70
+15    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+15-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:8:5-81
+15-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:8:22-78
+16
+17    <permission
+17-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+18        android:name="com.utcbase64.buddhistcalendar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+18-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+19        android:protectionLevel="signature" />
+19-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+20
+21    <uses-permission android:name="com.utcbase64.buddhistcalendar.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+21-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+21-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+22
+23    <application
+23-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:10:5-55:19
+24        android:allowBackup="true"
+24-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:11:9-35
+25        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+25-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+26        android:extractNativeLibs="false"
+27        android:icon="@drawable/ic_launcher_ebc"
+27-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:12:9-49
+28        android:label="Enscen Buddhist Calendar"
+28-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:13:9-49
+29        android:supportsRtl="true"
+29-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:14:9-35
+30        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+30-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:15:9-72
+31        <activity
+31-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:17:9-24:20
+32            android:name="com.utcbase64.buddhistcalendar.MainActivity"
+32-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:18:13-41
+33            android:exported="true" >
+33-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:19:13-36
+34            <intent-filter>
+34-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:20:13-23:29
+35                <action android:name="android.intent.action.MAIN" />
+35-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:21:17-69
+35-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:21:25-66
+36
+37                <category android:name="android.intent.category.LAUNCHER" />
+37-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:22:17-77
+37-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:22:27-74
+38            </intent-filter>
+39        </activity>
+40
+41        <receiver
+41-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:26:9-39:20
+42            android:name="com.utcbase64.buddhistcalendar.BuddhistCalendarWidget"
+42-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:27:13-51
+43            android:exported="true"
+43-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:29:13-36
+44            android:label="Lịch Phật" >
+44-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:28:13-38
+45            <intent-filter>
+45-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:30:13-35:29
+46                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+46-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:31:17-84
+46-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:31:25-81
+47                <action android:name="com.utcbase64.buddhistcalendar.action.REFRESH_WIDGET" />
+47-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:32:17-95
+47-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:32:25-92
+48                <action android:name="android.intent.action.BOOT_COMPLETED" />
+48-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:33:17-79
+48-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:33:25-76
+49                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+49-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:34:17-84
+49-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:34:25-81
+50            </intent-filter>
+51
+52            <meta-data
+52-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:36:13-38:73
+53                android:name="android.appwidget.provider"
+53-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:37:17-58
+54                android:resource="@xml/buddhist_calendar_widget_info" />
+54-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:38:17-70
+55        </receiver>
+56        <receiver
+56-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:41:9-53:20
+57            android:name="com.utcbase64.buddhistcalendar.BuddhistCalendarTallWidget"
+57-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:42:13-55
+58            android:exported="true"
+58-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:44:13-36
+59            android:label="Lịch Phật cao" >
+59-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:43:13-42
+60            <intent-filter>
+60-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:45:13-49:29
+61                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+61-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:31:17-84
+61-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:31:25-81
+62                <action android:name="android.intent.action.BOOT_COMPLETED" />
+62-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:33:17-79
+62-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:33:25-76
+63                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+63-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:34:17-84
+63-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:34:25-81
+64            </intent-filter>
+65
+66            <meta-data
+66-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:36:13-38:73
+67                android:name="android.appwidget.provider"
+67-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:37:17-58
+68                android:resource="@xml/buddhist_calendar_tall_widget_info" />
+68-->D:\Key truyenchuhay\buddhistCalendarAndroid\src\main\AndroidManifest.xml:38:17-70
+69        </receiver>
+70    </application>
+71
+72</manifest>

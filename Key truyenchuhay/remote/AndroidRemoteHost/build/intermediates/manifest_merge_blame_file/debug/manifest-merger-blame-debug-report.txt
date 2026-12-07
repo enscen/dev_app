@@ -1,0 +1,163 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.utcbase64.remotehost"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+11-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:4:5-79
+11-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:4:22-76
+12    <uses-permission android:name="android.permission.CAMERA" />
+12-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:5:5-65
+12-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:5:22-62
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+13-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:6:5-77
+13-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:6:22-74
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+14-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:7:5-87
+14-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:7:22-84
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION" />
+15-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:8:5-94
+15-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:8:22-91
+16    <uses-permission android:name="android.permission.INTERNET" />
+16-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:9:5-67
+16-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:9:22-64
+17    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+17-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:10:5-77
+17-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:10:22-74
+18    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+18-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:11:5-78
+18-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:11:22-75
+19    <uses-permission android:name="android.permission.WAKE_LOCK" />
+19-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:12:5-68
+19-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:12:22-65
+20
+21    <permission
+21-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+22        android:name="com.utcbase64.remotehost.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+22-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+23        android:protectionLevel="signature" />
+23-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+24
+25    <uses-permission android:name="com.utcbase64.remotehost.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+25-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+25-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+26
+27    <application
+27-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:14:5-71:19
+28        android:allowBackup="true"
+28-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:15:9-35
+29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+29-->[androidx.core:core:1.12.0] C:\Users\TOT DIGI\.gradle\caches\transforms-3\a02af45ee381eb3587200483e4a20c77\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+30        android:debuggable="true"
+31        android:extractNativeLibs="false"
+32        android:icon="@android:drawable/ic_menu_camera"
+32-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:16:9-56
+33        android:label="@string/app_name"
+33-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:17:9-41
+34        android:supportsRtl="true"
+34-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:18:9-35
+35        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+35-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:19:9-72
+36        <activity
+36-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:21:9-35:20
+37            android:name="com.utcbase64.remotehost.MainActivity"
+37-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:22:13-41
+38            android:exported="true"
+38-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:23:13-36
+39            android:launchMode="singleTop" >
+39-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:24:13-43
+40            <intent-filter>
+40-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:25:13-28:29
+41                <action android:name="android.intent.action.MAIN" />
+41-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:26:17-69
+41-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:26:25-66
+42
+43                <category android:name="android.intent.category.LAUNCHER" />
+43-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:27:17-77
+43-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:27:27-74
+44            </intent-filter>
+45            <intent-filter>
+45-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:29:13-34:29
+46                <action android:name="android.intent.action.VIEW" />
+46-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:30:17-69
+46-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:30:25-66
+47
+48                <category android:name="android.intent.category.DEFAULT" />
+48-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:31:17-76
+48-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:31:27-73
+49                <category android:name="android.intent.category.BROWSABLE" />
+49-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:32:17-78
+49-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:32:27-75
+50
+51                <data android:scheme="arm" />
+51-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:33:17-46
+51-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:33:23-43
+52            </intent-filter>
+53        </activity>
+54        <activity
+54-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:37:9-40:52
+55            android:name="com.utcbase64.remotehost.QrScannerActivity"
+55-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:38:13-46
+56            android:exported="false"
+56-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:39:13-37
+57            android:screenOrientation="portrait" />
+57-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:40:13-49
+58        <activity
+58-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:42:9-44:40
+59            android:name="com.utcbase64.remotehost.RemoteViewerActivity"
+59-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:43:13-49
+60            android:exported="false" />
+60-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:44:13-37
+61
+62        <service
+62-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:46:9-50:63
+63            android:name="com.utcbase64.remotehost.RemoteHostService"
+63-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:47:13-46
+64            android:enabled="true"
+64-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:48:13-35
+65            android:exported="false"
+65-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:49:13-37
+66            android:foregroundServiceType="mediaProjection" />
+66-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:50:13-60
+67        <service
+67-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:52:9-56:56
+68            android:name="com.utcbase64.remotehost.RemoteViewerService"
+68-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:53:13-48
+69            android:enabled="true"
+69-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:54:13-35
+70            android:exported="false"
+70-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:55:13-37
+71            android:foregroundServiceType="dataSync" />
+71-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:56:13-53
+72        <service
+72-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:58:9-69:19
+73            android:name="com.utcbase64.remotehost.RemoteInputAccessibilityService"
+73-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:59:13-60
+74            android:exported="true"
+74-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:60:13-36
+75            android:label="Enscen Remote Input"
+75-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:61:13-48
+76            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+76-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:62:13-79
+77            <intent-filter>
+77-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:63:13-65:29
+78                <action android:name="android.accessibilityservice.AccessibilityService" />
+78-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:64:17-92
+78-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:64:25-89
+79            </intent-filter>
+80
+81            <meta-data
+81-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:66:13-68:65
+82                android:name="android.accessibilityservice"
+82-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:67:17-60
+83                android:resource="@xml/accessibility_service" />
+83-->D:\Key truyenchuhay\remote\AndroidRemoteHost\src\main\AndroidManifest.xml:68:17-62
+84        </service>
+85    </application>
+86
+87</manifest>

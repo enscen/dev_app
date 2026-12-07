@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_background"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingLeft="10dp"
+    android:paddingTop="8dp"
+    android:paddingRight="4dp"
+    android:paddingBottom="4dp">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.35"
+        android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1.05"
+                android:orientation="horizontal">
+
+            <TextClock
+                android:id="@+id/widgetClock"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.85"
+                android:format12Hour="HH:mm"
+                android:format24Hour="HH:mm"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:textColor="#000000"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.25"
+                android:gravity="center_vertical"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/widgetWeather"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:textColor="#000000"
+                    android:textSize="9sp" />
+
+                <TextView
+                    android:id="@+id/widgetTemp"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:textColor="#000000"
+                    android:textSize="9sp" />
+
+                <TextView
+                    android:id="@+id/widgetHumidity"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:includeFontPadding="false"
+                    android:maxLines="1"
+                    android:textColor="#000000"
+                    android:textSize="9sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/widgetDate"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1.3"
+            android:gravity="center_vertical"
+            android:includeFontPadding="false"
+            android:maxLines="4"
+            android:textColor="#000000"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/widgetEvent"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1.65"
+            android:gravity="center_vertical"
+            android:includeFontPadding="false"
+            android:maxLines="6"
+            android:textColor="#4E8A31"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/widgetQuote"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1.8"
+            android:gravity="center_vertical"
+            android:includeFontPadding="false"
+            android:maxLines="8"
+            android:textColor="#00A9D6"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/widgetCalendarPane"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="4dp"
+        android:layout_weight="0.65">
+
+        <TextView
+            android:id="@+id/widgetMonthYear"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:lineSpacingExtra="-6dp"
+            android:textColor="#6600A9E0"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <GridLayout
+            android:id="@+id/widgetMiniCalendar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:columnCount="7"
+            android:rowCount="7">
+
+        <TextView android:id="@+id/cal0" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal1" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal2" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal3" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal4" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal5" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal6" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal7" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal8" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal9" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal10" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal11" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal12" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal13" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal14" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal15" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal16" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal17" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal18" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal19" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal20" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal21" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal22" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal23" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal24" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal25" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal26" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal27" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal28" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal29" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal30" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal31" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal32" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal33" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal34" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal35" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal36" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal37" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal38" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal39" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal40" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal41" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal42" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal43" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal44" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal45" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal46" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal47" style="@style/WidgetCalendarCell" />
+        <TextView android:id="@+id/cal48" style="@style/WidgetCalendarCell" />
+        </GridLayout>
+    </FrameLayout>
+
+</LinearLayout>
